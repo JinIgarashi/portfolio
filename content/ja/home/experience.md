@@ -18,6 +18,42 @@ date_format = "2006年1月"
 #   Leave `date_end` empty if it's your current employer.
 #   Begin/end multi-line descriptions with 3 quotes `"""`.
 [[experience]]
+  title = "OSGeo チャーターメンバー"
+  company = "OSGeo"
+  company_url = "https://www.osgeo.org"
+  company_logo = "osgeo"
+  location = "日本"
+  date_start = "2026-11-01"
+  date_end = ""
+  description = """
+Open Source Geospatial Foundation(OSGeo)は、コミュニティ主導の開発を通じて、オープンな地理空間技術の世界的な普及を支援する非営利団体です。
+
+2026年11月に[OSGeoチャーターメンバー](https://www.osgeo.org/about/charter-members/)に選出されました。チャーターメンバーは、OSGeoの理事および新しいチャーターメンバーを選出する役割を担っています。
+
+* 2018年から国際および地域のFOSS4Gカンファレンスに参加し、2019年以降は毎年登壇しています。
+* FOSS4G 2026 Hiroshimaの実行委員として運営しました。
+* maplibre-gl-terradrawの作者兼メンテナーであり、Terra Drawプロジェクトのコントリビューターでもあります。
+* maplibre-gl-exportやmaplibre-gl-legendなどの各種MapLibreプラグインのほか、東アフリカの水道事業体を支援するオープンソースツールを開発しています。
+"""
+
+[[experience]]
+  title = "Local Organizing Committee"
+  company = "FOSS4G Hiroshima 2026"
+  company_url = "https://2026.foss4g.org/"
+  company_logo = "foss4g2026"
+  location = "広島"
+  date_start = "2025-10-01"
+  date_end = "2026-12-31"
+  description = """
+OSGeoの国際会議FOSS4G 2026 Hiroshimaの実行委員(Local Organizing Committee、LOC)として、ボランティアで運営に携わりました。
+
+* 参加登録システムの運用
+* Travel Grant Programme(TGP、渡航支援プログラム)の運営
+* 参加者のビザ取得支援
+* 広報・コミュニケーション
+"""
+
+[[experience]]
   title = "ソフトウェアエンジニア"
   company = "Fracta"
   company_url = "https://fracta-jp.com/"

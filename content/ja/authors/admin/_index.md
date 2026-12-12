@@ -14,12 +14,12 @@ role: シニアソフトウェアエンジニア（GIS）
 
 # Organizations/Affiliations
 organizations:
-- name: Fracta
-  url: "https://fracta-jp.com"
-- name: リーズ大学修士課程（MSc水衛生工学21/22）
-  url: "https://courses.leeds.ac.uk/g062/water-sanitation-and-health-engineering-msc-eng-"
+- name: OSGeo Charter Members
+  url: "https://www.osgeo.org/about/charter-members/"
 - name: GIS for Water
   url: "https://water-gis.com"
+- name: Fracta
+  url: "https://fracta.ai"
 - name: WaQuAC-Net (Water Quality Asian Cooperation Network)
   url: "http://www.waquac.net/english"
 
